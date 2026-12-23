@@ -1,0 +1,16 @@
+{
+  "name": "gta-campus",
+  "version": "0.7.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/geometry.cjs && node tests/routes.cjs && node tests/gesture.cjs && node tests/aim.cjs && node tests/interiors.cjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "playwright-core": "1.51.1"
+  }
+}

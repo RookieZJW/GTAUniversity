@@ -1,0 +1,17 @@
+node_modules/
+.build/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.log
+*.zip
+desktop.ini
+Thumbs.db
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+/实机截图/*
+!/实机截图/建筑与室内/
+!/实机截图/奶娃捧腹亮掌.mp4

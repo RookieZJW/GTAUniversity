@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.blend binary
+*.png binary
+*.gz binary
+*.mp4 binary
+/GTA校园版.html -text linguist-generated=true
